@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Modelos 3D AR</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+        }
+        .menu {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .model-link {
+            display: block;
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.2s;
+        }
+        .model-link:hover {
+            transform: translateY(-5px);
+        }
+        .model-link h2 {
+            margin: 0 0 10px 0;
+            color: #007bff;
+        }
+        .model-link p {
+            margin: 0;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Galería de Modelos 3D AR</h1>
+    <p>Selecciona un modelo para ver en realidad aumentada en tu dispositivo Android.</p>
+    <div class="menu">
+        <a href="astronaut.html" class="model-link">
+            <h2>Astronauta</h2>
+            <p>Modelo de astronauta de ejemplo de model-viewer.</p>
+        </a>
+        <a href="gateway-core.html" class="model-link">
+            <h2>Núcleo Gateway</h2>
+            <p>Módulo central de la estación espacial Gateway de la NASA.</p>
+        </a>
+        <a href="tie-fighter.html" class="model-link">
+            <h2>Tie Fighter</h2>
+            <p>Nave icónica Tie Fighter de Star Wars.</p>
+        </a>
+    </div>
+</body>
+</html>

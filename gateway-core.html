@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 3D AR del Núcleo Gateway</title>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+        model-viewer {
+            width: 100%;
+            height: 500px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        p {
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Modelo 3D AR del Núcleo Gateway</h1>
+    <p>Toca el botón AR para ver en realidad aumentada en tu dispositivo Android.</p>
+    <model-viewer
+        src="Gateway%20Core.glb"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1">
+    </model-viewer>
+    <div style="max-width: 800px; margin: 20px auto; text-align: center; color: #333;">
+        <h2>Acerca del Núcleo Gateway</h2>
+        <p>Gateway es central para las misiones Artemis lideradas por la NASA para regresar a la Luna para el descubrimiento científico y trazar un camino para las primeras misiones humanas a Marte y más allá. La pequeña estación espacial será un puesto de avanzada multipropósito que apoyará misiones en la superficie lunar, ciencia en órbita lunar y exploración humana más allá en el cosmos. La NASA está trabajando con socios comerciales e internacionales para construir la Gateway de la humanidad.</p>
+    </div>
+</body>
+</html>
